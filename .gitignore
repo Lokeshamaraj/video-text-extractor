@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Environment & IDE
+.env
+.vscode/
+
+# Runtime media & generated index/artifacts
+input/
+output/
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
